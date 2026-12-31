@@ -9,7 +9,8 @@
 
 The wardrobe remembers your selected set. All glove and sleeve textures are included in the mod ZIP.
 ### 🎥 Preview
-<img width="1446" height="234" alt="image" src="https://github.com/user-attachments/assets/4b586c3c-9864-4f3f-9ef0-10ddf7365e1b" />
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/d59e562c-cbcc-407a-abfb-1444f06803e6" />
+
 
 
 ### 📥 Install
